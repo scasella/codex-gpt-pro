@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Pro"
+  short_description: "Prompt ChatGPT Pro in the browser"
+  default_prompt: "Use $gpt-pro to ask GPT Pro for a careful answer and wait for the result."

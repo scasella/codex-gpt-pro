@@ -1,0 +1,11 @@
+.DS_Store
+
+# Local first-run preference. This can reveal a user's private workflow choice
+# and should be generated locally, not published.
+gpt-pro/preferences.json
+
+# Editor and local scratch files.
+.idea/
+.vscode/
+*.swp
+*.tmp
